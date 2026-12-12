@@ -1,103 +1,84 @@
 # Speak Up Botswana Website
 
-## Project Overview
+## 📌 Project Overview
 
-Speak Up Botswana is a responsive multi-page website focused on **Gender-Based Violence (GBV) awareness, education and support**.
+Speak Up Botswana is a responsive, multi-page website developed to promote **Gender-Based Violence (GBV) awareness, education and support**.
 
-The website provides a digital platform where visitors can learn about GBV, access support and emergency resources, read survivor stories, explore educational content, participate in community events, share their experiences, volunteer and connect with organisations or individuals working to address GBV.
+The platform provides visitors with access to educational resources, emergency information, survivor stories, community events and opportunities to participate through volunteering, registration and story sharing.
 
-## Live Website
+## 🌐 Live Website
 
-**[View the Live Website](https://dikitsomotona-portfolio.github.io/speak-up-botswana-website/)**
+[**View Speak Up Botswana**](https://dikitsomotona-portfolio.github.io/speak-up-botswana-website/)
 
-## Website Features
+## 🛠️ Tools & Technologies
 
-* GBV awareness and educational content
-* Emergency and support information
-* Survivor stories
-* Educational resources and videos
-* Community events and awareness activities
-* Volunteer registration
-* Partnership opportunities
-* Story-sharing functionality
-* Visitor feedback form
-* Website search functionality
-* Responsive multi-page design
-* Multimedia content
-* Interlinked website navigation
+- HTML5
+- CSS3
+- JavaScript
+- Bootstrap
+- GitHub Pages
 
-## Pages
+## ⚙️ Website Features
 
-* **Home** — Introduction to Speak Up Botswana and access to key GBV information and support resources
-* **Stories** — Survivor stories and GBV awareness content
-* **Resources** — Educational materials and support resources
-* **Connect** — Opportunities to share stories, volunteer and connect with the initiative
-* **Events** — Community and GBV awareness activities
-* **Register** — Registration functionality
-* **Search** — Website search functionality
-* **Feedback** — Visitor feedback form
+- GBV awareness and educational content
+- Emergency and support information
+- Survivor stories
+- Educational resources and videos
+- Community events and awareness activities
+- Volunteer registration and partnership opportunities
+- Story-sharing functionality
+- Visitor feedback forms
+- Website search functionality
+- Responsive multi-page design
+- Multimedia integration
+- Interlinked website navigation
 
-## Technologies Used
+## 📄 Website Pages
 
-* HTML5
-* CSS3
-* JavaScript
-* Bootstrap
-* GitHub Pages
+- **Home** – Introduction to Speak Up Botswana and access to key information.
+- **Stories** – Survivor stories and GBV awareness content.
+- **Resources** – Educational materials and support resources.
+- **Connect** – Opportunities to share stories, volunteer and connect.
+- **Events** – Community activities and GBV awareness events.
+- **Register** – Registration functionality.
+- **Search** – Website search functionality.
+- **Feedback** – Visitor feedback form.
 
-## Technical Skills Demonstrated
+## 💻 Technical Skills Demonstrated
 
-### HTML5
+**HTML5**
+- Semantic webpage structure
+- Forms and input elements
+- Navigation and hyperlinks
+- Multimedia integration
 
-* Semantic webpage structure
-* Forms and input elements
-* Navigation and hyperlinks
-* Multimedia integration
-* Multi-page website development
+**CSS3**
+- Responsive layouts
+- Page styling and visual consistency
+- Form and navigation styling
+- Page-specific stylesheets
 
-### CSS3
+**JavaScript**
+- Client-side interactivity
+- Search functionality
+- Form interactions
+- Dynamic user interactions
 
-* Responsive layouts
-* Page styling and visual consistency
-* Form styling
-* Navigation styling
-* Page-specific stylesheets
+**Web Development**
+- Responsive web design
+- Front-end development
+- User interface design
+- Multi-page website development
+- Website navigation
+- Multimedia integration
+- Website deployment
 
-### JavaScript
+## 🚀 Deployment
 
-* Client-side interactivity
-* Search functionality
-* Form interactions
-* Dynamic user interactions
+The website is publicly hosted using **GitHub Pages**.
 
-### Web Development
+## 🏆 Project Outcome
 
-This project demonstrates practical skills in:
+The project demonstrates the development of a responsive, interactive, multi-page website using HTML5, CSS3, JavaScript and Bootstrap.
 
-* Responsive web design
-* Front-end development
-* User interface design
-* Website navigation
-* Form development
-* Multimedia integration
-* Client-side functionality
-* Cross-page consistency
-* Web deployment
-
-## Deployment
-
-The website is publicly deployed using **GitHub Pages**.
-
-## Project Outcome
-
-This project demonstrates how front-end web technologies can be used to develop an informative and interactive digital platform addressing **Gender-Based Violence awareness and support**.
-
-It combines HTML5, CSS3 and JavaScript with responsive design, forms, navigation, multimedia and client-side functionality to create a complete multi-page website.
-
-## Author
-
-**Dikitso Motona**
-
-Business Intelligence & Data Analytics Student
-
-Botswana Accountancy College
+It showcases how front-end web technologies can be applied to create an accessible digital platform for GBV awareness, education, support and community engagement.
